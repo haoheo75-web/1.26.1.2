@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.143.2.12
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780458162534
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780471413027
+  login: 1780471304611
+money: '0'
+last-account-name: WisXdomT
+logoutlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 3476.760518921765
+  y: 72.0625
+  z: 224.2689557052749
+  yaw: -165.33424377441406
+  pitch: 18.523021697998047
+lastlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 3473.5893081954237
+  y: 73.5625
+  z: 207.94531330441458
+  yaw: 66.3880615234375
+  pitch: 23.09709358215332

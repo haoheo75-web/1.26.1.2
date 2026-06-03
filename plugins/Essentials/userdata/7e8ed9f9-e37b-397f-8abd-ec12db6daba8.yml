@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.46.68.24
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780469012541
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780501238357
+  login: 1780500937121
+money: '0'
+last-account-name: reterker23
+logoutlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 3426.076524638293
+  y: 74.0
+  z: 211.63670412128485
+  yaw: 143.66485595703125
+  pitch: 33.71231460571289
+lastlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 17.560595352720487
+  y: 64.0
+  z: 7.300000011920929
+  yaw: -75.2723388671875
+  pitch: 17.2424259185791

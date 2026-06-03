@@ -1,0 +1,31 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.5.226.38
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780496435874
+  login: 1780495564256
+money: '0'
+last-account-name: GiveMeBolter
+logoutlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 3346.4888060035087
+  y: 73.0
+  z: 310.24940577164284
+  yaw: 85.03802490234375
+  pitch: 21.000072479248047

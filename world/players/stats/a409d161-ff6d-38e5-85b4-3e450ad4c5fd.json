@@ -1,0 +1,47 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:player": 1
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:dirt": 3,
+      "minecraft:grass_block": 1
+    },
+    "minecraft:used": {
+      "minecraft:snow": 78,
+      "minecraft:grass_block": 1,
+      "minecraft:netherrack": 30,
+      "minecraft:netherite_sword": 10,
+      "minecraft:cobweb": 1,
+      "minecraft:dirt": 46
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 40461,
+      "minecraft:walk_one_cm": 21768,
+      "minecraft:leave_game": 7,
+      "minecraft:mob_kills": 2,
+      "minecraft:damage_taken": 300,
+      "minecraft:damage_dealt": 688,
+      "minecraft:play_time": 62185,
+      "minecraft:jump": 81,
+      "minecraft:time_since_death": 40416,
+      "minecraft:sprint_one_cm": 4358,
+      "minecraft:fall_one_cm": 300,
+      "minecraft:total_world_time": 62185,
+      "minecraft:fly_one_cm": 48399,
+      "minecraft:crouch_one_cm": 448,
+      "minecraft:sneak_time": 167,
+      "minecraft:deaths": 2,
+      "minecraft:player_kills": 1
+    },
+    "minecraft:killed": {
+      "minecraft:ghast": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:netherrack": 1,
+      "minecraft:dirt": 3
+    }
+  },
+  "DataVersion": 4790
+}

@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.59.226.51
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780415088988
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780460784745
+  login: 1780460747085
+money: '0'
+last-account-name: Kandy_Minecraft
+logoutlocation:
+  world: d235f6e5-2bf7-4f36-bb80-18bea80847d0
+  world-name: world_nether
+  x: 429.6583832410759
+  y: 64.0
+  z: 61.12949026416642
+  yaw: -84.51510620117188
+  pitch: 14.298807144165039
+lastlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 26.5
+  y: 64.0
+  z: -6.5
+  yaw: 0.0
+  pitch: 0.0

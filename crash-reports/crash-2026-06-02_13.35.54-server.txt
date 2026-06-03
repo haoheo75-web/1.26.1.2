@@ -1,0 +1,103 @@
+---- Minecraft Crash Report ----
+// Oh - I know what I did wrong!
+
+Time: 2026-06-02 13:35:54
+Description: Exception in server tick loop
+
+org.spongepowered.configurate.loader.ParsingException: []: Unknown error occurred while loading
+	at org.spongepowered.configurate.loader.AbstractConfigurationLoader.load(AbstractConfigurationLoader.java:171)
+	at org.spongepowered.configurate.loader.AbstractConfigurationLoader.load(AbstractConfigurationLoader.java:69)
+	at org.spongepowered.configurate.loader.ConfigurationLoader.load(ConfigurationLoader.java:56)
+	at io.papermc.paper.configuration.Configurations.initializeWorldDefaultsConfiguration(Configurations.java:168)
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:278)
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1291)
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:304)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: mapping values are not allowed here
+ in 'reader', line 19, column 12:
+        enabled: true
+               ^
+
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.scanner.ScannerImpl.fetchValue(ScannerImpl.java:920)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.scanner.ScannerImpl.fetchMoreTokens(ScannerImpl.java:409)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.scanner.ScannerImpl.checkToken(ScannerImpl.java:242)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.parser.ParserImpl$ParseBlockMappingKey.produce(ParserImpl.java:637)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.parser.ParserImpl.peekEvent(ParserImpl.java:161)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.comments.CommentEventsCollector$1.peek(CommentEventsCollector.java:57)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.comments.CommentEventsCollector$1.peek(CommentEventsCollector.java:43)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.comments.CommentEventsCollector.collectEvents(CommentEventsCollector.java:136)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.comments.CommentEventsCollector.collectEvents(CommentEventsCollector.java:116)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.composeScalarNode(Composer.java:249)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.composeNode(Composer.java:214)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.composeValueNode(Composer.java:396)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.composeMappingChildren(Composer.java:361)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.composeMappingNode(Composer.java:329)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.composeNode(Composer.java:218)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.getNode(Composer.java:141)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.composer.Composer.getSingleNode(Composer.java:167)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.constructor.BaseConstructor.getSingleData(BaseConstructor.java:179)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.Yaml.loadFromReader(Yaml.java:508)
+	at org.spongepowered.configurate.yaml.internal.snakeyaml.Yaml.load(Yaml.java:461)
+	at org.spongepowered.configurate.yaml.YamlConfigurationLoader.loadInternal(YamlConfigurationLoader.java:207)
+	at org.spongepowered.configurate.yaml.YamlConfigurationLoader.loadInternal(YamlConfigurationLoader.java:48)
+	at org.spongepowered.configurate.loader.AbstractConfigurationLoader.load(AbstractConfigurationLoader.java:161)
+	... 7 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 26.1.2
+	Minecraft Version ID: 26.1.2
+	Operating System: Linux (amd64) version 6.8.0-1052-azure
+	Java Version: 25.0.2, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Microsoft
+	Memory: 1563164672 bytes (1490 MiB) / 2147483648 bytes (2048 MiB) up to 16106127360 bytes (15360 MiB)
+	Memory (heap): init: 2048MiB, used: 545MiB, committed: 2048MiB, max: 15360MiB
+	Memory (non-head): init: 007MiB, used: 149MiB, committed: 151MiB, max: 000MiB
+	CPUs: 4
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD EPYC 7763 64-Core Processor
+	Identifier: AuthenticAMD Family 25 Model 1 Stepping 1
+	Microarchitecture: Zen 3
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 2
+	Number of logical CPUs: 4
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 7997.93
+	Virtual memory used (MiB): 3877.57
+	Swap memory total (MiB): 0.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 111189.77, total: 120377.56
+	Space in storage for workdir (MiB): available: 13302.45, total: 32077.81
+	JVM Flags: 2 total; -Xms2G -Xmx15G
+	Debug Flags: 0 total; 
+	CraftBukkit Information: 
+   BrandInfo: Paper (papermc:paper) version 26.1.2-67-main@10a73fe (2026-05-31T17:09:48Z)
+   Running: Paper version 26.1.2-67-10a73fe (MC: 26.1.2) (Implementing API version 26.1.2.build.67-stable) false
+   Plugins: {}
+   Warnings: DEFAULT
+   Reload Count: 0
+   Threads: { RUNNABLE DestroyJavaVM: [], WAITING Log4j2-AsyncAppenderEventDispatcher-1-Async: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369), java.base@25.0.2/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520), java.base@25.0.2/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364), java.base@25.0.2/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310), java.base@25.0.2/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752), java.base@25.0.2/java.util.concurrent.ArrayBlockingQueue.take(ArrayBlockingQueue.java:421), org.apache.logging.log4j.core.appender.AsyncAppenderEventDispatcher.dispatchAll(AsyncAppenderEventDispatcher.java:100), org.apache.logging.log4j.core.appender.AsyncAppenderEventDispatcher.run(AsyncAppenderEventDispatcher.java:92)], TIMED_WAITING Yggdrasil Key Fetcher: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271), java.base@25.0.2/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803), java.base@25.0.2/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166), java.base@25.0.2/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], WAITING Paper I/O Worker #0: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223), ca.spottedleaf.concurrentutil.executor.QueueExecutorRunnable.mainLoop(QueueExecutorRunnable.java:108), ca.spottedleaf.concurrentutil.executor.QueueExecutorRunnable.doRun(QueueExecutorRunnable.java:115), ca.spottedleaf.concurrentutil.executor.QueueExecutorRunnable.run(QueueExecutorRunnable.java:42), ca.spottedleaf.concurrentutil.util.LazyRunnable.run(LazyRunnable.java:25), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], TIMED_WAITING Craft Scheduler Thread - 1: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408), java.base@25.0.2/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452), java.base@25.0.2/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194), java.base@25.0.2/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235), java.base@25.0.2/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], TIMED_WAITING JNA Cleaner: [java.base@25.0.2/java.lang.Object.wait0(Native Method), java.base@25.0.2/java.lang.Object.wait(Object.java:389), java.base@25.0.2/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123), java.base@25.0.2/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201), com.sun.jna.internal.Cleaner$CleanerThread.run(Cleaner.java:154)], TIMED_WAITING Common-Cleaner: [java.base@25.0.2/java.lang.Object.wait0(Native Method), java.base@25.0.2/java.lang.Object.wait(Object.java:389), java.base@25.0.2/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123), java.base@25.0.2/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201), java.base@25.0.2/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:146), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474), java.base@25.0.2/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)], RUNNABLE Server thread: [java.base@25.0.2/java.lang.Thread.dumpThreads(Native Method), java.base@25.0.2/java.lang.Thread.getAllStackTraces(Thread.java:2246), org.bukkit.craftbukkit.CraftCrashReport.get(CraftCrashReport.java:35), org.bukkit.craftbukkit.CraftCrashReport.get(CraftCrashReport.java:17), net.minecraft.SystemReport.setDetail(SystemReport.java:92), net.minecraft.CrashReport.<init>(CrashReport.java:37), net.minecraft.server.MinecraftServer.constructOrExtractCrashReport(MinecraftServer.java:1458), net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1396), net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:304), net.minecraft.server.MinecraftServer$$Lambda/0x0000000034069250.run(Unknown Source), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], WAITING Finalizer: [java.base@25.0.2/java.lang.Object.wait0(Native Method), java.base@25.0.2/java.lang.Object.wait(Object.java:389), java.base@25.0.2/java.lang.Object.wait(Object.java:351), java.base@25.0.2/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:137), java.base@25.0.2/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:215), java.base@25.0.2/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:165)], RUNNABLE Notification Thread: [], TIMED_WAITING Craft Scheduler Thread - 2: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408), java.base@25.0.2/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452), java.base@25.0.2/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194), java.base@25.0.2/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235), java.base@25.0.2/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], TIMED_WAITING ForkJoinPool.commonPool-worker-1: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109), java.base@25.0.2/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063), java.base@25.0.2/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027), java.base@25.0.2/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)], WAITING Paper Common Worker #0: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223), ca.spottedleaf.concurrentutil.executor.QueueExecutorRunnable.mainLoop(QueueExecutorRunnable.java:108), ca.spottedleaf.concurrentutil.executor.QueueExecutorRunnable.doRun(QueueExecutorRunnable.java:115), ca.spottedleaf.concurrentutil.executor.QueueExecutorRunnable.run(QueueExecutorRunnable.java:42), ca.spottedleaf.concurrentutil.util.LazyRunnable.run(LazyRunnable.java:25), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], TIMED_WAITING Worker-Main-1: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109), java.base@25.0.2/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063), java.base@25.0.2/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027), java.base@25.0.2/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)], RUNNABLE Reference Handler: [java.base@25.0.2/java.lang.ref.Reference.waitForReferencePendingList(Native Method), java.base@25.0.2/java.lang.ref.Reference.processPendingReferences(Reference.java:246), java.base@25.0.2/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:208)], RUNNABLE Signal Dispatcher: [], TIMED_WAITING process reaper: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408), java.base@25.0.2/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452), java.base@25.0.2/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194), java.base@25.0.2/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235), java.base@25.0.2/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474), java.base@25.0.2/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)], TIMED_WAITING Keep-Alive-Timer: [java.base@25.0.2/java.lang.Thread.sleepNanos0(Native Method), java.base@25.0.2/java.lang.Thread.sleepNanos(Thread.java:509), java.base@25.0.2/java.lang.Thread.sleep(Thread.java:540), java.base@25.0.2/sun.net.www.http.KeepAliveCache.run(KeepAliveCache.java:224), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474), java.base@25.0.2/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)], TIMED_WAITING Craft Scheduler Thread - 0: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408), java.base@25.0.2/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452), java.base@25.0.2/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194), java.base@25.0.2/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235), java.base@25.0.2/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], TIMED_WAITING Craft Scheduler Thread - 3: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408), java.base@25.0.2/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452), java.base@25.0.2/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194), java.base@25.0.2/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235), java.base@25.0.2/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], TIMED_WAITING PaperFilledProfileCache-cleanup-0: [java.base@25.0.2/jdk.internal.misc.Unsafe.park(Native Method), java.base@25.0.2/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271), java.base@25.0.2/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803), java.base@25.0.2/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166), java.base@25.0.2/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076), java.base@25.0.2/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614), java.base@25.0.2/java.lang.Thread.runWith(Thread.java:1487), java.base@25.0.2/java.lang.Thread.run(Thread.java:1474)], TIMED_WAITING Timer hack thread: [java.base@25.0.2/java.lang.Thread.sleepNanos0(Native Method), java.base@25.0.2/java.lang.Thread.sleepNanos(Thread.java:509), java.base@25.0.2/java.lang.Thread.sleep(Thread.java:540), net.minecraft.util.Util$10.run(Util.java:981)],}
+   
+   Force Loaded Chunks: {}
+	Server Running: true
+	Player Count: 0 / 10; []
+	Active Data Packs: vanilla, file/bukkit, paper
+	Available Data Packs: file/bukkit, minecart_improvements, paper, redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Experimental
+	World Seed: -8308236977477341312
+	Suppressed Exceptions: ~~NONE~~
+	Is Modded: Definitely; Server brand changed to 'Paper'
+	Type: Dedicated Server

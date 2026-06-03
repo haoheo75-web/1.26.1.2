@@ -1,0 +1,31 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.127.187.9
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780381572691
+  login: 1780381259767
+money: '0'
+last-account-name: Scotty56
+logoutlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: -9.706734774652594
+  y: 63.0
+  z: 5.283703023328557
+  yaw: 155.55010986328125
+  pitch: 11.2499361038208

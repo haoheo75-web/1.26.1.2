@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.104.168.224
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780496080228
+  login: 1780495872937
+money: '0'
+last-account-name: Dull
+logoutlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 3435.368076973382
+  y: 74.0
+  z: 209.1463431912743
+  yaw: -42.89996337890625
+  pitch: 18.60013771057129
+lastlocation:
+  world: f543cdf0-9501-4165-8546-b5f0eb52b1f9
+  world-name: world
+  x: 3444.762499988079
+  y: 74.0
+  z: 217.30000001192093
+  yaw: 39.44999313354492
+  pitch: 10.200010299682617

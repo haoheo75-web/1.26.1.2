@@ -1,0 +1,49 @@
+settings:
+  tpa_cooldown: 30 # Cooldown in Seconds, before a Player can send another TPA-Request.
+  tpa_request_timeout: 60 # Time in Seconds, until a TPA-Request runs out.
+  check_for_updates: true # Checks Modrinth every 12 hours for a new version.
+  modrinth_project_slug: "simpletpaplugin" # Modrinth project slug used for update notifications.
+
+sounds:
+  tpa_request_sent: "entity.experience_orb.pickup"
+  tpa_request_received: "entity.player.levelup"
+  tpa_accept: "entity.enderman.teleport"
+  tpa_deny: "entity.villager.no"
+  tpa_expired: "entity.item.break"
+  tpa_toggle_enabled: "block.note_block.bass"
+  tpa_toggle_disabled: "block.note_block.pling"
+
+messages:
+  tpa_request_sent: "§7[§6Dịch Chuyển§7] §fĐã gửi yêu cầu TPA đến §b%target%§f."
+  tpa_request_received: "§7[§6Dịch Chuyển§7] §b%player% §fmuốn dịch chuyển đến vị trí của bạn!"
+  tpa_accept_success: "§7[§6Dịch Chuyển§7] §a✔ §fBạn đã đồng ý yêu cầu của §b%player%§f."
+  tpa_accept_teleport: "§7[§6Dịch Chuyển§7] §a➤ §fBạn đã được dịch chuyển đến §b%player%§f."
+  tpa_deny_success: "§7[§6Dịch Chuyển§7] §c✖ §fBạn đã từ chối yêu cầu của §b%player%§f."
+  tpa_no_request: "§7[§6Dịch Chuyển§7] §cBạn không có yêu cầu TPA nào đang chờ."
+  tpa_request_exists: "§7[§6Dịch Chuyển§7] §cBạn đã gửi một yêu cầu TPA trước đó rồi."
+  player_not_online: "§7[§6Dịch Chuyển§7] §cNgười chơi này hiện không online."
+  wrong_usage: "§7[§6Dịch Chuyển§7] §eSai lệnh! Sử dụng: §b/%command% <Tên_Người_Chơi>"
+  tpa_cancel_success: "§7[§6Dịch Chuyển§7] §c✖ §fĐã hủy yêu cầu TPA của bạn."
+  tpa_cancel_notify: "§7[§6Dịch Chuyển§7] §c! §b%player% §fđã hủy yêu cầu dịch chuyển."
+  tpa_request_expired_sender: "§7[§6Dịch Chuyển§7] §e⏳ §fYêu cầu TPA đến §b%target% §fđã hết thời gian."
+  tpa_request_expired_receiver: "§7[§6Dịch Chuyển§7] §e⏳ §fYêu cầu TPA từ §b%player% §fđã hết thời gian."
+  tpa_cooldown: "§7[§6Dịch Chuyển§7] §e⏳ §fVui lòng đợi §c%seconds% giây §fđể tiếp tục gửi TPA."
+  config_reloaded: "§7[§6Dịch Chuyển§7] §a§l✔ §aĐã tải lại cấu hình thành công!"
+  no_permission: "§7[§6Dịch Chuyển§7] §c§l✖ §cBạn không có quyền sử dụng lệnh này!"
+  tpa_toggle_enabled: "§7[§6Dịch Chuyển§7] §c✖ §fBạn đã §cTẮT §fnhận yêu cầu TPA."
+  tpa_toggle_disabled: "§7[§6Dịch Chuyển§7] §a✔ §fBạn đã §aBẬT §fnhận yêu cầu TPA."
+  tpa_target_not_accepting: "§7[§6Dịch Chuyển§7] §cNgười chơi %target% hiện đang tắt nhận TPA."
+  version_info: "§7[§6SimpleTPA§7] §fPhiên bản: %current% | Mới nhất: %latest% | %url%"
+  update_available_console: "[SimpleTPA] Đã có phiên bản mới (%version%)! Tải tại: %url%"
+  update_available_player: "§7[§6SimpleTPA§7] §eĐã có phiên bản mới §a(%version%)§e! §fTải ngay tại: §b%url%"
+
+clickable_messages:
+  accept_text: "  §a§l[ ✔ CHẤP NHẬN ]  "
+  accept_hover: "§aNhấp vào để đồng ý dịch chuyển!"
+  accept_command: "/tpaccept"
+  accept_color: "GREEN"
+
+  deny_text: "  §c§l[ ✖ TỪ CHỐI ]  "
+  deny_hover: "§cNhấp vào để từ chối dịch chuyển!"
+  deny_command: "/tpdeny"
+  deny_color: "RED"

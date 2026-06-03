@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:spruce_log": 5
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 7283,
+      "minecraft:walk_one_cm": 11834,
+      "minecraft:total_world_time": 7283,
+      "minecraft:leave_game": 2,
+      "minecraft:crouch_one_cm": 65,
+      "minecraft:sneak_time": 4,
+      "minecraft:play_time": 7283,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 7283
+    },
+    "minecraft:mined": {
+      "minecraft:spruce_log": 6,
+      "minecraft:spruce_leaves": 4
+    }
+  },
+  "DataVersion": 4790
+}
